@@ -17,6 +17,7 @@ pnpm dev
 ```
 
 Open [localhost:3000](http://localhost:3000) to view the app.
+Run `pnpm check` before opening a pull request; it runs the same checks as CI.
 
 ## How verification works
 
