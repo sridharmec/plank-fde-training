@@ -6,6 +6,18 @@ One repository for the whole course. Day 1 scaffolds it, and every day after
 adds to it: WorkBot, an enterprise workflow platform, grows here week by week.
 There are no per-day folders. The project is the deliverable.
 
+## Local development
+
+Use Node.js 24 and pnpm:
+
+```sh
+nvm use
+pnpm install
+pnpm dev
+```
+
+Open [localhost:3000](http://localhost:3000) to view the app.
+
 ## How verification works
 
 When you finish a day, open the day's page in the course and press
